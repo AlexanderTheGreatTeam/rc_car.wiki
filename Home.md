@@ -45,6 +45,9 @@ https://www.battery.store.bg/p140086/bateria-9v-vyglerod-cinkova-6f22k-1-broj.ht
 
 Батерии 1.5V AA(обикновенни)
 https://www.battery.store.bg/p140060/bateria-aa-vyglerod-cinkova-r6k-4-broia.html
+2x 1.83лв
+
+Всяко шаси с мотори от стара колика с дистанционно ще Ви свърши работа.
 
 ## 2. Софтуер
 
