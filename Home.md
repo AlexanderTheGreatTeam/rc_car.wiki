@@ -11,7 +11,7 @@ Arduino UNO
 http://erelement.com/arduino-uno  (Официален реселър на Ардуино за България) 
 46.00 лв 
 
-HC-06 Bluetooth - https://bazar.bg/%D0%BE%D0%B1%D1%8F%D0%B2%D0%B0%E2%80%9310946539/%D0%B0%D1%80%D0%B4%D1%83%D0%B8%D0%BD%D0%BE-%D0%B1%D0%BB%D1%83%D1%82%D1%83%D1%82-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB-hc-06-arduino-bluetooth-hc-06
+HC-06 Bluetooth - https://bazar.bg/%D0%BE%D0%B1%D1%8F%D0%B2%D0%B0%E2%80%9310946539/%D0%B0%D1%80%D0%B4%D1%83%D0%B8%D0%BD%D0%BE-%D0%B1%D0%BB%D1%83%D1%82%D1%83%D1%82-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB-hc-06-arduino-bluetooth-hc-06 \n
 10.50лв
 
 Драйвер за моторите:
