@@ -70,3 +70,4 @@ https://www.battery.store.bg/p140060/bateria-aa-vyglerod-cinkova-r6k-4-broia.htm
 5. Нужно е да имате количка, която да е конструирана по правилния модел за употреба
 
 ## 4. Начин на употреба
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/sfieWWG08cQ/0.jpg)](https://www.youtube.com/watch?v=sfieWWG08cQ)
